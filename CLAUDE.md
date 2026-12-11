@@ -101,6 +101,10 @@ Integrates three MCP servers (GitHub, Jira, Context7/Laravel) with five custom c
 - `BE_JIRA_URL`, `BE_JIRA_EMAIL`, `BE_JIRA_API_TOKEN` - Jira credentials
 - `BE_LARAVEL_PROJECT_PATH` - Path to Laravel project for Context7 MCP
 
+### epic-breakdown
+
+A single skill (`skills/epic-breakdown/`) that breaks a PRD + Figma into Jira epics and MA/FE tickets. Uses remote HTTP MCP servers (Figma, Atlassian) with OAuth, so it needs no environment variables. Team-specific Jira values live in the skill's `config.yaml`; a project can override them with `.claude/epic-breakdown.yaml`.
+
 ## Important Notes
 
 - This repository contains **configuration files only**, not executable code

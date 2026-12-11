@@ -57,6 +57,17 @@ A comprehensive plugin for backend engineers working with Laravel, GitHub, and J
 - `/debug-laravel` - Debug Laravel issues with context awareness
 - `/api-design` - Design RESTful APIs following best practices
 
+### Epic Breakdown
+
+Turns a PRD section and its Figma designs into Jira epics and MA (mobile app) / FE (web) tickets in the Behemoth BEHSTP format, after analyzing the MusoraApp and musora-platform-frontend codebases. Drafts are reviewed before anything is created in Jira.
+
+**Install:**
+```bash
+/plugin install epic-breakdown@musora-engineering
+```
+
+**Setup:** none beyond signing in. It uses the remote Figma and Atlassian MCP servers: run `/mcp` and sign in to each once. See [plugins/epic-breakdown/README.md](plugins/epic-breakdown/README.md).
+
 ## Environment Setup
 
 ### Quick Setup (Recommended)

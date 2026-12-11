@@ -17,6 +17,17 @@
       },
       "category": "development",
       "keywords": ["backend", "laravel", "github", "jira", "mcp"]
+    },
+    {
+      "name": "epic-breakdown",
+      "source": "./plugins/epic-breakdown",
+      "description": "Break a PRD section and Figma designs into Jira epics and MA/FE tickets in any Jira project, grounded in codebase analysis, with a guided intake and a review gate before anything is created",
+      "version": "1.4.0",
+      "author": {
+        "name": "Musora Engineering"
+      },
+      "category": "productivity",
+      "keywords": ["jira", "figma", "prd", "epic", "planning", "tickets"]
     }
   ]
 }
