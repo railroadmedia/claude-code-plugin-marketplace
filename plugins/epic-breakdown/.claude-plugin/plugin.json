@@ -1,0 +1,10 @@
+{
+  "name": "epic-breakdown",
+  "description": "Break a PRD section and its Figma designs into Jira epics and MA (mobile app) / FE (web) tickets in the Behemoth format, in any Jira project, grounded in analysis of the MusoraApp and musora-platform-frontend codebases",
+  "version": "1.4.0",
+  "author": {
+    "name": "Musora Engineering"
+  },
+  "homepage": "https://github.com/railroadmedia/claude-code-plugin-marketplace",
+  "keywords": ["jira", "figma", "prd", "epic", "planning", "tickets", "mcp"]
+}

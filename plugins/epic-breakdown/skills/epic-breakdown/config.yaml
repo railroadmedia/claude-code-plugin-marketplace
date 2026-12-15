@@ -1,0 +1,45 @@
+# Team defaults for epic-breakdown.
+# A project can override any key by adding .claude/epic-breakdown.yaml with the same structure.
+
+jira:
+  site: musora.atlassian.net
+  project: BEHSTP     # fallback only; each run uses the epic's project or the one the user names
+  issue_types:        # matched by name in the target project; ids differ per project
+    epic: Epic
+    story: Story
+    task: Task
+  priority: Low
+  fields:
+    team:
+      id: customfield_10001
+      value: 89bd78a2-e9f1-470a-a60b-d70451864ded   # Tech - Behemoth
+    dev_work:
+      id: customfield_10586
+      # matched by value; the option id is read from the target project's create screen
+      MA: { value: "Mobile App" }
+      FE: { value: "Front End (Web)" }
+    story_points:
+      id: customfield_10052
+      set: false          # past tickets used 1 as a placeholder; set true to keep that
+  dependency_link: Blocks   # "<blocker> blocks <ticket>" / "is blocked by"
+  initial_status: Backlog   # every created ticket must end in this status (some projects' automations
+                            # move a ticket to "Blocked" when a blocking link is added; move it back)
+  editable_statuses: [Backlog, To Do, Blocked]   # on a rerun, existing tickets in these statuses are edited in place;
+                                                 # others (work started) get a linked follow-up task instead
+  related_link: Relates     # links a follow-up task to the ticket it changes
+
+platforms:
+  MA:
+    title_prefix: "MA - "
+    repo: MusoraApp                  # matched against the git remote or folder name
+  FE:
+    title_prefix: "FE - "
+    repo: musora-platform-frontend
+
+prd:
+  story_id_pattern: "US-[A-Z]+-[A-Z]+-\\d{2}"
+
+conventions:
+  max_ticket_days: 4
+  max_acceptance_criteria: 10   # per ticket; aim lower. Combine related behaviours instead of one line each
+  labels: []
